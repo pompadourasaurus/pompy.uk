@@ -15,6 +15,12 @@ const nextConfig: NextConfig = {
         permanent: false,
         basePath: false,
       },
+      {
+        source: "/bakeoff",
+        destination: "https://justgiving.com/page/pompytition",
+        permanent: false,
+        basePath: false,
+      },
     ]
   },
 }
