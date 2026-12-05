@@ -21,6 +21,12 @@ const nextConfig: NextConfig = {
         permanent: false,
         basePath: false,
       },
+      {
+        source: "/yapcraft-jingle-jam",
+        destination: "https://donate.tiltify.com/edce329d-a8f0-4027-af9a-fbc5eedd8611",
+        permanent: false,
+        basePath: false,
+      },
     ]
   },
 }
