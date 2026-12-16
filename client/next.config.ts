@@ -27,6 +27,12 @@ const nextConfig: NextConfig = {
         permanent: false,
         basePath: false,
       },
+      {
+        source: "/stc2026",
+        destination: "https://tilt.fyi/LttdtC4Os2",
+        permanent: false,
+        basePath: false,
+      },
     ]
   },
 }
